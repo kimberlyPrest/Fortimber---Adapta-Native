@@ -36,3 +36,7 @@
 ## 2026-12-01 (noite) — Meu dia
 
 - Emenda na PF-23: página "Meu dia" com todos os afazeres da pessoa (menções, checklists, aprovações e exceções do setor, navios e tarefas pessoais), CA-PF-23-10 e PF-T23.7. Total: 133 tasks.
+
+## 2026-12-01 (noite, 2) — Manual de uso
+
+- Emenda na PF-23: Manual de uso no sistema, com capítulos por tela, busca e "?" contextual em todas as telas (CA-PF-23-11, PF-T23.8). Total: 134 tasks.

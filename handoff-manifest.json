@@ -5,11 +5,11 @@
     "adapta": "0.7.0",
     "adaptaCliente": "0.7.0"
   },
-  "generatedAt": "2026-12-01T18:51:39.000Z",
+  "generatedAt": "2026-12-01T19:02:35.000Z",
   "files": [
     {
       "path": "04_fase-atual/fase.md",
-      "sha256": "d1f8cb255c1bdfb574a884a2e9727511a2ac97c1705d4539d6004add9dd62f2f",
+      "sha256": "f030def9d0ca054372f39f6b2ea38dcc7a2e0e82697521493307abd41e3de0b2",
       "classification": "fase-atual"
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "path": "04_fase-atual/specs/spec-pf-23-contrato-360-cliente-360-e-paineis.md",
-      "sha256": "8105032c237b3c8ab503c12da60763f94ee5a11c4d70e5e14c18c47a3c5c81ec",
+      "sha256": "1ce3d033e9999d28e29d8bb03a2a35b170e291bad1ef5c7a70c5327a006e07b0",
       "classification": "spec-fase-atual"
     }
   ],

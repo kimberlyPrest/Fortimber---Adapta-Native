@@ -378,3 +378,37 @@ O projeto pode ser considerado entregue quando: (1) capacidades priorizadas das 
 - `04-Mapeamento-Processos/00-Contexto/[Fortimber] Tarefas para o Mapeamento de Processos.pdf` — roteiro proposto para descoberta.
 - `04-Mapeamento-Processos/00-Contexto/fortimber.pdf` — briefing e síntese diagnóstica.
 - `04-Mapeamento-Processos/02-Processos_mapeados/01-Controle de Produção.md` — arquivo sem fluxo preenchido na data da análise.
+
+## 16. Emenda de 01/12/2026 — pacote final e integrações
+
+**Origem:** consultoria de 01/12/2026 (Kimberly Prestes e Fábio Pimentel, com o alinhamento prévio de Fábio com a Direção) e validação da consultora no mesmo dia. Esta emenda não apaga as seções anteriores; ela muda o modo de entrega e o recorte das integrações a partir desta data.
+
+### 16.1 Modo de entrega
+
+- As fases 2, 3, 4 e 5 do §8 passam a ser entregues **juntas, num pacote único**, em `04_fase-atual/`. O time da Fortimber constrói em sequência, por ondas, **sem parar para liberação entre tasks**.
+- As SPECs da Fase 2 liberadas em 19/10/2026 foram substituídas e arquivadas em `05_entregas/fase-2-plano-19-10/`. O que já foi construído a partir delas continua valendo e é aproveitado nas SPECs novas.
+- Ordem das ondas: 1 Base configurável → 2 Contrato → 3 Produção, estoque e disponibilidade → 4 Documentação, exportação, embarque e faturamento → 5 Acompanhamento → 6 Segurança, limpeza e aceite.
+
+### 16.2 Integrações
+
+| Fonte | Como entra neste pacote |
+|---|---|
+| Omie | Leitura automática agendada. O vínculo com o contrato passa a ser o **Projeto do Omie** (um projeto por contrato), escolhido pelo Financeiro numa lista. A observação em texto livre fica só como último recurso. |
+| Santos Brasil (Tecon Santos) | Leitura automática pela API "Integra Aqui" do Portal do Cliente, além da entrada manual e por planilha. |
+| Siscomex (Portal Único): LPCO e DU-E | Leitura automática por chave de acesso, além da entrada manual e por planilha. |
+| SISFLORA-PA, SISAP, SysApp, Dolphin | Planilha (modelo por fonte) ou entrada manual. A integração automática dessas fontes fica fora deste pacote e é decisão futura da Fortimber. |
+| Área de dados (Postgres) | Fora (decisão de 23/11/2026). |
+
+Todas as fontes continuam **somente leitura**. Nenhuma escrita em sistema de origem e nenhum envio externo neste pacote.
+
+### 16.3 Itens novos incorporados
+
+1. **Configuração pela tela:** listas, parâmetros, regras de negócio, etapas e campos são editáveis no sistema, com dono, vigência e histórico. As decisões D-F1-01 a D-F1-07 viram parâmetros com selo "premissa não aprovada" até a aprovação da área dona.
+2. **Campos personalizados do contrato**, definidos pelo administrador ou criados num contrato específico.
+3. **Grupos de permissão** por página e ação, com exceção por usuário.
+4. **Aviso de paralisação** (órgão, sistema externo ou parada interna), exibido nos contratos afetados e registrado no histórico.
+5. **Segurança e limpeza** ficam na última onda, antes do aceite.
+
+### 16.4 O que não muda
+
+Princípios do §7 e do §9, critérios globais do §8 (fase 5) e critério de encerramento do §14. O resultado de negócio e o objetivo operacional do §1 continuam os mesmos.

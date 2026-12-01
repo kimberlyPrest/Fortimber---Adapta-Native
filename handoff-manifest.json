@@ -5,97 +5,118 @@
     "adapta": "0.7.0",
     "adaptaCliente": "0.7.0"
   },
-  "generatedAt": "2026-10-19T14:33:44.007Z",
+  "generatedAt": "2026-12-01T17:14:34.000Z",
   "files": [
     {
       "path": "04_fase-atual/fase.md",
-      "sha256": "0997c533bf414e4bf0f6be28b330510fa475fe8da3b6ed49831e3ec72a8a8fbb",
+      "sha256": "5e01a381fd7dee94f58c2ef94224974f6a76a9a8541afb82ed8df6632112ddf6",
       "classification": "fase-atual"
     },
     {
       "path": "04_fase-atual/specs/00-INDICE.md",
-      "sha256": "f60ab409b1a333b886be8b9aa3f8c02ae61eb59a3d0b2b76134e880f4f57ee85",
+      "sha256": "911cdf663fe67bd7eb016d30bc9d752a4d945b3f140b80c859b70624b9ee6000",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-01-saldo-correto-com-varias-fontes.md",
-      "sha256": "3ec00d17423ad314cfcc2272d4534842098bcec5de7c9009e77b63ca33ca069c",
+      "path": "04_fase-atual/specs/spec-pf-01-configuracoes-e-parametros.md",
+      "sha256": "b25120612ce9d5a03b5a804786b38c477217595bbb1337d2e1f8ba0344f5fd42",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-02-visao-geral-sem-dados-ficticios.md",
-      "sha256": "01ccc40ddc4178e2309042c5e62e544f51d3a88ce039b092c620f1efc7a899ab",
+      "path": "04_fase-atual/specs/spec-pf-02-usuarios-grupos-e-permissoes.md",
+      "sha256": "2443ca5abe20b36e8fea7bd94ab9c6ec3663085ccea0fb339e023f764d8e53b1",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-03-acesso-endurecido-e-uat-atribuivel.md",
-      "sha256": "46dcf2aa4b6e3c07ce3eb0c500a426a844b23b3f92ebb6e75f98413d03b41459",
+      "path": "04_fase-atual/specs/spec-pf-03-campos-personalizados.md",
+      "sha256": "1b6e3d949a3314ed382afe1d2b799a3d5657d595f301705e59932de34cf70a2c",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-04-regras-de-negocio-aprovadas.md",
-      "sha256": "8fd115f1aaeee04d8af4161d580ac1597f9d41620f0cf9eb7a900ba352c8f9c6",
+      "path": "04_fase-atual/specs/spec-pf-04-cadastro-do-contrato-mae.md",
+      "sha256": "60798b83d5361b18f07b3e6c78e670f90853bd2cf8bd674d93c667f03b438df2",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-05-arquitetura-ambientes-e-operacao.md",
-      "sha256": "421e76ce7c73d1d1a4b33d9be0337318befb0d8992ef05fc840a2f2373c4e6da",
+      "path": "04_fase-atual/specs/spec-pf-05-desdobramento-mae-filhos.md",
+      "sha256": "0c4d5d3201956324a07eb537ab64c3dd2057230b7476cb93eaefb71e182d74ed",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-06-uat-da-fase-1-com-amostra-real.md",
-      "sha256": "c1366ef0fa52b60a4397600e1caf7e46d9df05699ef9dd32c9207484fdd3dd0e",
+      "path": "04_fase-atual/specs/spec-pf-06-fluxo-de-etapas-e-aprovacao.md",
+      "sha256": "f760005ce277a82d475b81776411009812d4e7167c4aca44a655750ddbfe12be",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-07-cadastro-de-fontes-e-fonte-da-verdade.md",
-      "sha256": "e09b0cc1533b74cf57dbd71c5680ea70fd239b658314310c019b2b2e88fe9e91",
+      "path": "04_fase-atual/specs/spec-pf-07-aditivos-cancelamento-e-encerramento.md",
+      "sha256": "9d966962ffe8b7210571137a089cd81969fd3a720bde479d8bc948dd13df74b3",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-08-sincronizacao-versionada.md",
-      "sha256": "6f8cc51e05df1a7899a08fc5db4f454585a64350fce81b1ad018e88b2be55ee0",
+      "path": "04_fase-atual/specs/spec-pf-08-producao-e-rom.md",
+      "sha256": "5b1740589889eb17482767d64637f4b692444140fe270b45234387e473dd2001",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-09-conta-de-servico-e-api-de-ingestao.md",
-      "sha256": "991dac5fb3a54305844eb7850eec6bab025943286316b6e9d84880a2b3570a83",
+      "path": "04_fase-atual/specs/spec-pf-09-estoque-reservas-e-disponibilidade.md",
+      "sha256": "0e7f898ca7ee9357ead7e6efa1bb74bfc029802ad8bb1f7a302229532f98f28b",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-10-conector-de-contratos-area-de-dados.md",
-      "sha256": "853c27874418a349475948c5191bde04fb8e7d8c0d508f15dae1f2054c235382",
+      "path": "04_fase-atual/specs/spec-pf-10-necessidade-de-producao.md",
+      "sha256": "3a1ab89ebad9743bc57f35452edcc74cfc8cd3a9b5fe1f6b9ce1fe27de0cc8a7",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-11-conector-omie-faturamento.md",
-      "sha256": "0383ed645170783cdbe97903fbfc7c354a301d3a70e3160e1365f7341f880bb3",
+      "path": "04_fase-atual/specs/spec-pf-11-documentacao-florestal-e-coc.md",
+      "sha256": "d57a763b583c6fa08ad8b733d50e871b2eab5faa88559bc11a2f1bfb1393cb60",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-12-fila-de-divergencias.md",
-      "sha256": "a2646bd408a35d4df8a28761457acdb6ef6e41e20c94eac26ac935788b6be8cb",
+      "path": "04_fase-atual/specs/spec-pf-12-lpco-e-due-siscomex.md",
+      "sha256": "ba1c49f2f6065d247f657985fbd6097dbe8072e0800f8272e1d8d70be0efd2ed",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-13-saude-das-fontes-e-frescor.md",
-      "sha256": "30353cc26f2d58b1c882e56f5f1a305b4082638520cbf9965bb0e3963f2f769f",
+      "path": "04_fase-atual/specs/spec-pf-13-embarque-e-porto-santos-brasil.md",
+      "sha256": "5e09d1c8eb2ee4d3244be0f2309f69319cb22fed2a456222f0d36e763364f996",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-14-indicadores-reais-e-cobertura.md",
-      "sha256": "640bb8cdcf71a8042537e79bf8c4a07f6c602f5f8b8ac634c1bc6f9f51957118",
+      "path": "04_fase-atual/specs/spec-pf-14-faturamento-omie-por-projeto.md",
+      "sha256": "f7a7188fab355b209948b5d36d1510781d0e91b7a225910819bc8ab149b4da3b",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-15-inventario-das-fontes-nao-integradas.md",
-      "sha256": "48b42fbb99628c8e94891f4e678089c9d670a0ef9bafe77d12aeae64522e78d3",
+      "path": "04_fase-atual/specs/spec-pf-15-aviso-de-paralisacao.md",
+      "sha256": "323657cdbfbc0ce356c4c096ac002976c7704ad0f586b06b69a767c2bfcff5d1",
       "classification": "spec-fase-atual"
     },
     {
-      "path": "04_fase-atual/specs/spec-f2-16-uat-e-aceite-da-fase-2.md",
-      "sha256": "71ad7af1aaec51cc1f22bf3353b60b0077a471ffd509b52c3ca24b551f4ae001",
+      "path": "04_fase-atual/specs/spec-pf-16-alertas-e-fila-de-excecoes.md",
+      "sha256": "1be8c208cf43e395d20b121c90a2f36bf44e40d8c0eaec73b6b33356c2990978",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-17-fontes-cargas-e-saude.md",
+      "sha256": "c76a4df948b7e7cdbd63ea4ccfcd082d654e8600df3b11808bf9d906932ab7d2",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-18-visao-geral-indicadores-e-exportacao.md",
+      "sha256": "b3c17f3a9b8ea581ad62b6173dd5b190260fa8b837bc0dc512a5beebc8149fb1",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-19-seguranca-e-limpeza.md",
+      "sha256": "8be43f08e3549760f964f31fa5d0896a32cd5231307036db67dcab8fca72b3bd",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-20-validacao-e-aceite-final.md",
+      "sha256": "020c7f112e27bb0877a69536e4df24a204aa13b3a0135ce93ec65af93bc80fbb",
       "classification": "spec-fase-atual"
     }
-  ]
+  ],
+  "package": "pacote-final-fases-2-a-5"
 }

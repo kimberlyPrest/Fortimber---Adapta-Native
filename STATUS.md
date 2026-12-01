@@ -1,32 +1,34 @@
 # Status do projeto
 
-**Atualizado em:** 19/10/2026
-**Fase atual:** 2 — Integrações e reconciliação das fontes prioritárias
-**Estado:** Fase 2 liberada; nenhuma task iniciada.
+**Atualizado em:** 01/12/2026
+**Fase atual:** pacote final — fases 2 a 5 entregues juntas (Emenda de 01/12/2026, escopo §16)
+**Estado:** pacote liberado; construção em sequência pelas ondas 1 a 6, sem parar para liberação entre tasks.
 
-## Fase 1 — encerrada com ressalvas
+## O que mudou em 01/12/2026
 
-O sistema (`Fortimber/fortimber-zzniaopq4`, PocketBase via Skip) entregou lista e detalhe de contratos, carga CSV, papéis e tela de UAT. A Fase 1 foi aceita com ressalvas, que são o primeiro trabalho da Fase 2 (Onda 0):
+- As fases 2 a 5 passaram a ser um pacote único: 20 SPECs (PF-01 a PF-20) e 116 tasks em 6 ondas, em `04_fase-atual/`.
+- O plano da Fase 2 de 19/10 foi substituído e arquivado em `05_entregas/fase-2-plano-19-10/`. O que já foi construído a partir dele continua valendo.
+- Integrações deste pacote: Omie (vínculo por Projeto), Santos Brasil e Siscomex (LPCO e DU-E) com leitura automática, sempre com entrada manual e por planilha. SISFLORA, SISAP, SysApp e Dolphin entram por planilha ou à mão.
+- Regras de negócio, listas, prazos, campos e permissões passam a ser configuráveis pela tela.
 
-- saldo desconta duas vezes a mesma entrega quando duas fontes a reportam (SPEC-F2-01);
-- Visão Geral exibe dados fictícios (SPEC-F2-02);
-- falhas de autorização e UAT sem registro de quem respondeu (SPEC-F2-03);
-- regras D-F1-01 a D-F1-07 ainda são premissas, sem aprovação (SPEC-F2-04);
-- arquitetura, ambientes e backup não registrados (SPEC-F2-05);
-- UAT ainda não executado com amostra real (SPEC-F2-06).
+## Situação do sistema (leitura do código em 01/12/2026, versão 0.0.131)
 
-A Fase 1 está arquivada em `05_entregas/fase-1/`.
+Já existe: login único com guarda de rota; lista, detalhe e hierarquia mãe → filhos; saldo por várias fontes; carga de planilha; leitura do Omie (coleta manual); fila de divergências; tela Fontes (só leitura); Visão Geral com dados reais; tela de UAT. O que falta está nas SPECs PF-01 a PF-20.
 
 ## Próximos passos
 
-1. Iniciar a leva A de `04_fase-atual/fase.md`: 25 tasks independentes, incluindo as correções de saldo, Visão Geral e acesso.
-2. Agendar a sessão de decisão das regras D-F1-01 a D-F1-07 com o patrocinador e o Comercial (SPEC-F2-04).
-3. A TI registra a ADR-001 e testa a restauração do backup (SPEC-F2-05).
+1. Onda 1 — Base configurável (PF-01 a PF-03).
+2. Em paralelo, a Fortimber providencia os itens da tabela "O que a Fortimber providencia" em `04_fase-atual/fase.md` (campos do contrato, matriz de permissões, chave de acesso do Siscomex, login da Santos Brasil, projetos no Omie, planilhas-exemplo, amostra real).
 
-## Bloqueios conhecidos
+## Onde parou
 
-- Conectores só entram em produção depois da Onda 0 e com backup testado.
-- Acesso de leitura ao banco da área de dados para o conector depende da TI (F2-T32).
-- Siscomex, sistema do porto, SISAP e Dolphin dependem de resposta dos fornecedores (SPEC-F2-15).
+| Onda | Situação |
+|---|---|
+| 1 — Base configurável | A fazer |
+| 2 — Contrato | A fazer |
+| 3 — Produção, estoque e disponibilidade | A fazer |
+| 4 — Documentação, exportação, embarque e faturamento | A fazer |
+| 5 — Acompanhamento | A fazer |
+| 6 — Segurança, limpeza e aceite | A fazer |
 
 Nenhuma aprovação funcional ou liberação para produção é inferida pelo estado deste repositório.

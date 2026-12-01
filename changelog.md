@@ -15,3 +15,12 @@
 - Onda 0 com as correções da Fase 1 (saldo multifonte, Visão Geral real, acesso, regras de negócio, arquitetura e UAT com amostra real).
 - Sysflora passou para a Fase 3; Siscomex, porto, SISAP e Dolphin ficam só com inventário de viabilidade nesta fase.
 - Manifesto migrado para `adapta-cliente-handoff/v1`; adicionados `CLAUDE.md` e `.claude/settings.json`.
+
+## 2026-12-01 — Pacote final (fases 2 a 5 juntas)
+
+- Emenda de 01/12/2026 incluída no escopo (§16): entrega única das fases 2 a 5, recorte das integrações e itens novos.
+- Plano da Fase 2 de 19/10 arquivado em `05_entregas/fase-2-plano-19-10/` (substituído).
+- `04_fase-atual/` com 20 SPECs (PF-01 a PF-20) e 116 tasks em 6 ondas: base configurável, contrato, produção e estoque, documentação/exportação/embarque/faturamento, acompanhamento, e segurança, limpeza e aceite.
+- Cada SPEC ganhou a seção "Regras de negócio na tela".
+- Integrações: Omie por Projeto; Santos Brasil e Siscomex com leitura automática; demais fontes por planilha ou à mão. Área de dados e inventário de fontes saíram.
+- `AGENTS.md` atualizado para execução em sequência, sem parar entre tasks.

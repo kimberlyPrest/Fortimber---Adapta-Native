@@ -6,7 +6,7 @@
 
 ## O que mudou em 01/12/2026
 
-- As fases 2 a 5 passaram a ser um pacote único: 23 SPECs (PF-01 a PF-23) e 134 tasks em 6 ondas, em `04_fase-atual/`.
+- As fases 2 a 5 passaram a ser um pacote único: 23 SPECs (PF-01 a PF-23) e 135 tasks em 6 ondas, em `04_fase-atual/`.
 - O plano da Fase 2 de 19/10 foi substituído e arquivado em `05_entregas/fase-2-plano-19-10/`. O que já foi construído a partir dele continua valendo.
 - Integrações deste pacote: Omie (vínculo por Projeto), Santos Brasil e Siscomex (LPCO e DU-E) com leitura automática, sempre com entrada manual e por planilha. SISFLORA, SysApp e Dolphin entram por planilha ou à mão. SISAP saiu deste pacote (01/12, tarde).
 - Complemento de 01/12 (tarde): fluxo de trabalho com responsáveis, distribuição e checklists (PF-21), comentários com menções (PF-22), Contrato 360, Cliente 360 e painéis com indicadores (PF-23), e Configurações que criam parâmetros, listas e etapas.

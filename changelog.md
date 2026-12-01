@@ -40,3 +40,7 @@
 ## 2026-12-01 (noite, 2) — Manual de uso
 
 - Emenda na PF-23: Manual de uso no sistema, com capítulos por tela, busca e "?" contextual em todas as telas (CA-PF-23-11, PF-T23.8). Total: 134 tasks.
+
+## 2026-12-01 (noite, 3) — Tour guiado
+
+- Emenda na PF-23: tour guiado de boas-vindas com passos editáveis (CA-PF-23-12, PF-T23.9). Total: 135 tasks.

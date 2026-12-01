@@ -115,6 +115,7 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 |---|---|---|---|
 | 01/12/2026 | Decisão da consultora em 01/12/2026 (noite) | PF-T23.7 (nova) | Página "Meu dia" com todos os afazeres da pessoa |
 | 01/12/2026 | Decisão da consultora em 01/12/2026 (noite) | PF-T23.8 (nova) | Manual de uso dentro do sistema, com "?" em cada tela |
+| 01/12/2026 | Decisão da consultora em 01/12/2026 (noite) | PF-T23.9 (nova) | Tour guiado de boas-vindas |
 
 **Emenda de 01/12/2026 (noite):** nova página **Meu dia**, logo abaixo do Painel no menu, para todos os grupos. Lista, numa página só, todos os afazeres da pessoa logada, agrupados em Atrasados, Hoje e Próximos dias: menções a ela (SPEC-PF-22), checklists em que ela é a responsável (SPEC-PF-21), aprovações e exceções do setor dela (SPEC-PF-16), navios perto do deadline para Logística e Direção (sem repetir o que já aparece como exceção) e tarefas pessoais que ela mesma anota ("Anotar uma tarefa para hoje"). Cada linha tem o tipo, o contrato, a ação que leva à tela certa e a marca "feito". Marcar como feito em "Meu dia" não resolve a exceção (isso continua em "Tratar"). Ao lado: progresso do dia (feitos/total) e contagem por tipo. A tarefa pessoal só é vista pela própria pessoa. No topo das páginas, a busca e o sino ficam lado a lado.
 
@@ -131,3 +132,11 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 | ID | Task | Dono | SPEC | Checklist/aceite | Recorte da prova | Status |
 |---|---|---|---|---|---|---|
 | PF-T23.8 | Construir o Manual de uso (capítulos, busca, "?" contextual em todas as telas e edição pelo administrador) | Fábio Pimentel (Champion) | SPEC-PF-23 | "?" abre o capítulo certo.<br>Busca funciona.<br>Edição com histórico. | CA-PF-23-11 | A fazer |
+
+**Emenda de 01/12/2026 (noite, 3):** **tour guiado de boas-vindas**. Uma sequência de passos que destaca cada parte do sistema (painel, "O que fazer agora", aviso de paralisação, Contrato 360, régua e "falta para avançar", checklist, trilha de origem, licença e navio, comentários, disponibilidade, faturamento por projeto, cargas de planilha, configurações, Meu dia e assistente) e explica, em linguagem de negócio, o que a pessoa ganha com ela. Abre por convite na primeira visita, pelo botão "Fazer o tour guiado" no Painel e pelo endereço com `#tour`; navega com Próximo e Voltar e pelas setas do teclado, e fecha com Esc. Os textos dos passos são editáveis pelo administrador, para acompanhar mudanças de configuração.
+
+**CA-PF-23-12:** o tour abre pelos três caminhos, cada passo destaca o elemento certo da tela e fecha sem deixar nada bloqueado; o convite não volta depois de visto na mesma sessão.
+
+| ID | Task | Dono | SPEC | Checklist/aceite | Recorte da prova | Status |
+|---|---|---|---|---|---|---|
+| PF-T23.9 | Construir o tour guiado de boas-vindas (passos editáveis, convite na primeira visita, botão no Painel, endereço #tour, teclado) | Fábio Pimentel (Champion) | SPEC-PF-23 | Três formas de abrir.<br>Destaque certo em cada passo.<br>Textos editáveis. | CA-PF-23-12 | A fazer |

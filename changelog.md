@@ -24,3 +24,11 @@
 - Cada SPEC ganhou a seção "Regras de negócio na tela".
 - Integrações: Omie por Projeto; Santos Brasil e Siscomex com leitura automática; demais fontes por planilha ou à mão. Área de dados e inventário de fontes saíram.
 - `AGENTS.md` atualizado para execução em sequência, sem parar entre tasks.
+
+## 2026-12-01 (tarde) — Complemento do pacote final
+
+- Novas SPECs: PF-21 (fluxo de trabalho: responsáveis, distribuição e checklists), PF-22 (comentários e menções) e PF-23 (Contrato 360, Cliente 360 e painéis com indicadores). Total: 23 SPECs e 132 tasks.
+- Emendas (append-only) em PF-01, PF-02, PF-06, PF-08, PF-09, PF-10, PF-14, PF-17 e PF-18.
+- SISAP sai deste pacote; produção entra à mão ou pela planilha de produção genérica.
+- Lançamento do Omie sem vínculo resolvido por três caminhos (corrigir no Omie, vincular aqui com sugestões explicadas, fora de contrato).
+- Escopo §16.5 com o complemento.

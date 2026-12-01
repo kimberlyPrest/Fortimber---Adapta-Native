@@ -110,4 +110,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido.
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-08 | SISAP fora do catálogo deste pacote |
+
+**Emenda de 01/12/2026 (tarde):** O **SISAP sai do catálogo de fontes deste pacote** e aparece na tela Fontes com a situação "fora deste pacote — decisão de 01/12/2026", sem modelo de planilha, frequência ou atraso. A exceção de fonte atrasada não vale para ele. A produção passa a entrar pela planilha de produção genérica (SPEC-PF-08). Ajusta o CA-PF-17-1 (as fontes ativas são oito; o SISAP aparece só com a situação acima), o CA-PF-17-7 (não se aplica ao SISAP), o cenário principal da tabela (planilha de produção genérica no lugar da do SISAP) e a task PF-T17.6 (sem modelo do SISAP).

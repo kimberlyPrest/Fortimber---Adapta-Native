@@ -110,4 +110,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido.
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-21, SPEC-PF-22, SPEC-PF-23 | Painel e indicadores no padrão da PF-23 |
+
+**Emenda de 01/12/2026 (tarde):** O Painel e os indicadores seguem a SPEC-PF-23: indicadores coloridos com mini-gráfico e variação em relação ao período anterior, área suave para séries no tempo, lista de saldo por cliente e o "O que fazer agora" com menções (SPEC-PF-22) e responsável (SPEC-PF-21). As fórmulas, os filtros, a exportação e as regras de permissão não mudam. Ajusta a forma de verificar o CA-PF-18-1 e o CA-PF-18-2 (cada indicador colorido continua com fórmula, n/N, fonte e "atualizado em", e o clique abre a lista que o compõe).

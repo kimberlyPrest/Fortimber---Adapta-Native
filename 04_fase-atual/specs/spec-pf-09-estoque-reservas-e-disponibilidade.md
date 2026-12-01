@@ -106,4 +106,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-23 | Tela abre em Disponibilidade com indicadores |
+
+**Emenda de 01/12/2026 (tarde):** A tela de estoque passa a abrir em **Disponibilidade** (antes abria em Posições), com a faixa de indicadores coloridos clicáveis no topo, conforme a SPEC-PF-23; Posições e Reservas continuam acessíveis na mesma tela. Ajusta a forma de verificar o CA-PF-09-4 (a disponibilidade é a primeira visão); as regras de cálculo e os demais critérios não mudam.

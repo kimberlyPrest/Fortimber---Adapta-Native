@@ -108,4 +108,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido.
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-21 (aba Fluxo de trabalho); PF-T01 existentes | Criar parâmetro e lista novos pela tela; aba "Fluxo de trabalho" |
+
+**Emenda de 01/12/2026 (tarde):** Configurações passa a permitir **criar parâmetro novo** (nome, tipo número/texto/lista/sim-não/data, unidade, dono, valor, vigência e tela onde é usado) e **criar lista nova** (nome e itens), além de editar os existentes. Todo parâmetro criado entra com o selo "premissa não aprovada" até a área dona aprovar, e segue as mesmas regras de histórico, vigência e versão no cálculo. Configurações ganha a aba "Fluxo de trabalho", especificada na SPEC-PF-21. Ajusta o CA-PF-01-1 (vale também para lista criada pela tela) e o CA-PF-01-4 (vale para parâmetro criado pela tela); os demais critérios ficam como estão.

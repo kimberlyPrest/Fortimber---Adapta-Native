@@ -112,4 +112,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-21, SPEC-PF-22, SPEC-PF-23; PF-T06.1, PF-T06.3, PF-T06.4 | Etapas criadas pela tela; checklist no "falta"; Histórico na Atividade; layout 360 |
+
+**Emenda de 01/12/2026 (tarde):** As etapas podem ser **criadas, reordenadas e desativadas** pela tela; a etapa nova pede nome, setor, posição, campos obrigatórios, limite (prazo máximo) e código legado. O checklist obrigatório da etapa (SPEC-PF-21) entra no "falta para avançar" e bloqueia o avanço como os campos obrigatórios. A linha do tempo passa a aparecer como a visão "Histórico" da área Atividade (SPEC-PF-22), continuando só leitura. O detalhe do contrato segue o layout da SPEC-PF-23. Ajusta o CA-PF-06-1 (inclui criar com todos os campos da etapa nova), o CA-PF-06-3 (o que falta inclui itens obrigatórios do checklist) e o CA-PF-06-6 (a linha do tempo é verificada na visão "Histórico").

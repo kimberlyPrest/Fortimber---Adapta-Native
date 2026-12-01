@@ -124,4 +124,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido.
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | PF-T02.1 e PF-T02.2 (ampliação) | Novas ações "reatribuir" e "marcar checklist de outro" para a SPEC-PF-21 e "apagar comentário" para a SPEC-PF-22 |
+
+**Emenda de 01/12/2026 (tarde):** a matriz ganha três ações: **reatribuir** (trocar o responsável de um contrato; padrão: Administrador e Direção, e o próprio setor da etapa), **marcar checklist de outro** (marcar item do checklist sem ser o responsável; padrão: só Administrador) e **apagar comentário** (padrão: só Administrador). As três seguem a regra geral: conferidas no servidor, editáveis pela tela, com exceção por usuário e auditoria. Ajusta CA-PF-02-1 (a matriz padrão inclui as três ações) e a tabela da matriz na seção "Regras de negócio na tela".

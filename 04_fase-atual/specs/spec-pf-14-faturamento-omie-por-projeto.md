@@ -113,4 +113,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido.
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | PF-T14.3 | Três caminhos para lançamento sem vínculo na fila |
+
+**Emenda de 01/12/2026 (tarde):** Fica detalhado **como vincular um lançamento sem vínculo**, em três caminhos na fila: (1) **recomendado — corrigir na origem:** o sistema mostra o nome do projeto a usar e o Financeiro inclui o projeto no lançamento do Omie; o item fica "aguardando próxima leitura" e se resolve sozinho quando a leitura trouxer o projeto; (2) **vincular aqui:** o sistema sugere contratos do mesmo cliente com pontuação explicada (mesmo cliente, volume compatível com o saldo, espécie e produto, data próxima do embarque); a pessoa escolhe um e escreve a justificativa; o vínculo fica marcado "manual", com autor e data do servidor; (3) **não é de contrato:** marcar "fora de contrato" (ex.: reposição, venda avulsa) com justificativa; o item sai da fila e não entra em nenhum saldo. A sugestão nunca vira vínculo sozinha: nada é ligado por aproximação sem a escolha de uma pessoa. Ajusta a regra 4 e o CA-PF-14-3 (o item da fila mostra os três caminhos; o vínculo manual aparece marcado "manual"; "fora de contrato" não entra em saldo) e a task PF-T14.3.

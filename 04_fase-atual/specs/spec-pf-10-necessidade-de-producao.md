@@ -104,4 +104,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-23 | Necessidade por produto na visão de Produção |
+
+**Emenda de 01/12/2026 (tarde):** A necessidade por produto passa a aparecer também na visão de Produção (SPEC-PF-23), no mesmo formato da disponibilidade da SPEC-PF-09: falta produzir, em produção (estimado), oferta livre e lacuna, por produto, espécie e local. O cálculo não muda. Ajusta a forma de verificar o CA-PF-10-4 (a lacuna aparece nessa visão); os demais critérios ficam como estão.

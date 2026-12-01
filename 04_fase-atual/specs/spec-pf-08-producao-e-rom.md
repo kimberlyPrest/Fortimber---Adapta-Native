@@ -108,4 +108,6 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisões da consultora em 01/12/2026 (tarde) | SPEC-PF-17, SPEC-PF-23; PF-T08 de planilha | SISAP fora deste pacote; planilha de produção genérica |
+
+**Emenda de 01/12/2026 (tarde):** **O SISAP sai deste pacote**: a Fortimber não vai enviar a planilha dele agora. Produção e ROM entram à mão ou pela **planilha de produção genérica** (modelo único, com o mesmo cabeçalho validado, checagem de duplicidade e reversão). A visão de Produção segue a SPEC-PF-23 (abre com os gráficos de produção por semana, contratado × produzido e necessidade por produto). Ajusta o CA-PF-08-3 (a prova usa a planilha de produção genérica no lugar da planilha do SISAP) e os dados de teste do TDD (sem exemplo de SISAP); os demais critérios ficam como estão.

@@ -21,7 +21,7 @@
 | Onda | Objetivo | SPECs |
 |---|---|---|
 | 1 — Base configurável | Listas, parâmetros, permissões e campos editáveis pela tela | PF-01, PF-02, PF-03 |
-| 2 — Contrato | Cadastro completo, desdobramento, fluxo de etapas, aditivos e cancelamento | PF-04, PF-05, PF-06, PF-07 |
+| 2 — Contrato | Cadastro completo, desdobramento, fluxo de etapas, aditivos, cancelamento, responsáveis e checklists, comentários e o Contrato 360 | PF-04, PF-05, PF-06, PF-07, PF-21, PF-22, PF-23 |
 | 3 — Produção, estoque e disponibilidade | Produção e ROM, estoque, reservas, disponibilidade e necessidade de produção | PF-08, PF-09, PF-10 |
 | 4 — Documentação, exportação, embarque e faturamento | Documentação florestal, LPCO e DU-E, embarque e faturamento | PF-11, PF-12, PF-13, PF-14 |
 | 5 — Acompanhamento | Avisos de paralisação, alertas e exceções, fontes e indicadores | PF-15, PF-16, PF-17, PF-18 |
@@ -37,6 +37,7 @@
 | Login do Portal do Cliente da Santos Brasil para o sistema e 3 a 5 contêineres para a prova | Logística Fortimber | PF-13 |
 | Criar no Omie um Projeto por contrato e passar a escolhê-lo nos lançamentos | Financeiro Fortimber | PF-14 |
 | Planilhas-exemplo de produção, ROM, estoque e SISFLORA | Produção e Documentação florestal Fortimber | PF-08, PF-09, PF-11 |
+| Quem faz cada etapa, como distribuir (fixo, rodízio ou porcentagem) e o checklist de cada etapa | Direção e áreas Fortimber | PF-21 |
 | Amostra real de 20 a 30 contratos | Carol (Comercial/Contratos) | PF-20 |
 
 ## Aceite do pacote (escopo §8 e §14)
@@ -52,7 +53,8 @@
 
 ## Fora deste pacote
 
-- Integração automática de SISFLORA, SISAP, SysApp e Dolphin (entram por planilha ou à mão).
+- Integração automática de SISFLORA, SysApp e Dolphin (entram por planilha ou à mão).
+- SISAP (a Fortimber não vai subir a planilha agora; produção entra à mão ou pela planilha de produção genérica).
 - Área de dados (Postgres) como fonte (decisão de 23/11/2026).
 - Escrita em qualquer sistema de origem e envio externo (e-mail, mensagens) a clientes.
 - Margem contábil e política financeira (a margem fica oculta até o parâmetro "margem liberada").
@@ -101,6 +103,22 @@
 | PF-T07.4 | Implementar Cancelar, Reativar e Encerrar com as regras de mãe e filhos | Fábio Pimentel (Champion) | SPEC-PF-07 | Regras 7 a 11.<br>Lista de filhos pendentes. | CA-PF-07-6, -7 e -8 | 2 | A fazer |
 | PF-T07.5 | Validar aditivos, cancelamento e encerramento com uma família real de contratos | Carol (Comercial/Contratos) | SPEC-PF-07 | Cenário com aditivo, cancelado e encerrado conferido. | CA-PF-07-2, -6 e -8 | 2 | A fazer |
 | PF-T07.6 | Aprovar a regra de encerramento da mãe e a tolerância de excedente | Direção Fortimber | SPEC-PF-07 | Parâmetros aprovados (aprovador e data); selo removido. | CA-PF-07-5 e -8 | 2 | A fazer |
+| PF-T21.1 | Criar a aba "Fluxo de trabalho" com modo de atribuição, pessoas, %, continuidade e checklist por etapa, no padrão de parâmetro | Fábio Pimentel (Champion) | SPEC-PF-21 | Cinco modos editáveis.<br>Soma de % validada.<br>Checklist padrão da CoC. | CA-PF-21-1 e -2 | 2 | A fazer |
+| PF-T21.2 | Atribuir o responsável no servidor ao entrar na etapa, com continuidade, "Pegar para mim", "Reatribuir" e registro da regra | Fábio Pimentel (Champion) | SPEC-PF-21 | Regras 2 a 9.<br>Concorrência tratada. | CA-PF-21-1, -3, -7 e -9 | 2 | A fazer |
+| PF-T21.3 | Exibir o checklist no contrato com marca, anexo e autor do servidor e ligá-lo ao "Falta para avançar" | Fábio Pimentel (Champion) | SPEC-PF-21 | Regras 10 a 12 e 14.<br>403 sem permissão. | CA-PF-21-4, -5 e -6 | 2 | A fazer |
+| PF-T21.4 | Redistribuir os contratos de usuário desativado e filtrar "Meus contratos" e "O que fazer agora" por responsável | Fábio Pimentel (Champion) | SPEC-PF-21 | Só usuários ativos.<br>"Sem dono" à parte. | CA-PF-21-8 e -10 | 2 | A fazer |
+| PF-T21.5 | Validar modos, pessoas e checklists de cada etapa com as áreas e obter a aprovação da Direção | Carol (Comercial/Contratos) | SPEC-PF-21 | Checklist da CoC conferido pela Documentação florestal.<br>Selo "premissa não aprovada" retirado. | CA-PF-21-1 e -4 | 2 | A fazer |
+| PF-T22.1 | Criar as coleções de comentários e versões e a área "Atividade" com "Comentários" e "Histórico" na mãe e no filho | Fábio Pimentel (Champion) | SPEC-PF-22 | Autor e hora do servidor.<br>"Histórico" só leitura. | CA-PF-22-1 e -2 | 2 | A fazer |
+| PF-T22.2 | Implementar editar com prazo por parâmetro e apagar só pelo Administrador, conferidos no servidor | Fábio Pimentel (Champion) | SPEC-PF-22 | Marca "editado".<br>"Comentário removido" com motivo. | CA-PF-22-3 e -4 | 2 | A fazer |
+| PF-T22.3 | Implementar a menção de pessoa e de grupo com checagem de acesso, aviso no sino e item no "O que fazer agora" | Fábio Pimentel (Champion) | SPEC-PF-22 | Só usuários ativos.<br>Sem envio externo. | CA-PF-22-5, -6, -7 e -9 | 2 | A fazer |
+| PF-T22.4 | Agregar os comentários no Cliente 360 respeitando a permissão de cada contrato | Fábio Pimentel (Champion) | SPEC-PF-22 | Contrato sem acesso não aparece. | CA-PF-22-8 | 2 | A fazer |
+| PF-T22.5 | Validar o uso de comentários e menções com Produção e Documentação florestal e aprovar os parâmetros com a Direção | Carol (Comercial/Contratos) | SPEC-PF-22 | Prazo de edição e menção de grupo aprovados. | CA-PF-22-3 e -7 | 2 | A fazer |
+| PF-T23.1 | Montar o Contrato 360 do filho em três colunas com árvore, régua, indicadores, seções e coluna direita fixa | Fábio Pimentel (Champion) | SPEC-PF-23 | Sem sub-rotas.<br>Seções independentes. | CA-PF-23-1, -2, -3 e -4 | 2 | A fazer |
+| PF-T23.2 | Montar o Contrato 360 da mãe e o Cliente 360 | Fábio Pimentel (Champion) | SPEC-PF-23 | Barra por etapa.<br>Comentários agregados. | CA-PF-23-4 e -5 | 2 | A fazer |
+| PF-T23.3 | Criar a faixa de indicadores clicáveis e os três tipos de gráfico nos sete painéis | Fábio Pimentel (Champion) | SPEC-PF-23 | Produção e Estoque nas visões indicadas.<br>Fórmula visível. | CA-PF-23-6 | 2 | A fazer |
+| PF-T23.4 | Criar o "O que fazer agora" com responsável, menções e exceções | Fábio Pimentel (Champion) | SPEC-PF-23 | Mesma lista em todas as páginas iniciais. | CA-PF-23-9 | 2 | A fazer |
+| PF-T23.5 | Aplicar a permissão de valores no servidor nas três páginas e o layout de celular | Fábio Pimentel (Champion) | SPEC-PF-23 | Resposta sem valores para quem não pode.<br>Uma coluna no celular. | CA-PF-23-7 e -8 | 2 | A fazer |
+| PF-T23.6 | Validar Contrato 360, Cliente 360 e painéis com as áreas e aprovar os indicadores com a Direção | Carol (Comercial/Contratos) | SPEC-PF-23 | Painéis conferidos por Produção, Logística e Financeiro. | CA-PF-23-4, -5 e -6 | 2 | A fazer |
 | PF-T08.1 | Criar as coleções de produção e ROM e migrar os ROMs existentes | Fábio Pimentel (Champion) | SPEC-PF-08 | Coleções com acesso por grupo.<br>Migração sem evento duplicado. | CA-PF-08-1 | 3 | A fazer |
 | PF-T08.2 | Construir a aba "Produção" e os formulários manuais com as regras de unidade, duplicidade e "sem dado" | Fábio Pimentel (Champion) | SPEC-PF-08 | Regras 1 a 5 e 8.<br>`registrarROM` sem tolerância fixa. | CA-PF-08-2, -4, -7 e -8 | 3 | A fazer |
 | PF-T08.3 | Criar os modelos de planilha por fonte e ligar à pré-validação, publicação e reversão de Cargas | Fábio Pimentel (Champion) | SPEC-PF-08 | Três modelos.<br>Reversão exata. | CA-PF-08-3 e -4 | 3 | A fazer |

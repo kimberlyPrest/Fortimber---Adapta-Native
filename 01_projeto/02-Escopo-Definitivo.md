@@ -412,3 +412,12 @@ Todas as fontes continuam **somente leitura**. Nenhuma escrita em sistema de ori
 ### 16.4 O que não muda
 
 Princípios do §7 e do §9, critérios globais do §8 (fase 5) e critério de encerramento do §14. O resultado de negócio e o objetivo operacional do §1 continuam os mesmos.
+
+### 16.5 Complemento de 01/12/2026 (tarde)
+
+- **SISAP:** sai deste pacote. A Fortimber não vai subir a planilha agora; produção e ROM entram à mão ou pela planilha de produção genérica.
+- **Fluxo de trabalho (SPEC-PF-21):** cada etapa define quem faz, como o item é distribuído (qualquer pessoa do setor pega, responsável fixo, rodízio, por porcentagem ou escolha na hora), se o responsável continua na etapa seguinte e o checklist com anexos que precisa ser cumprido para avançar.
+- **Comentários e menções (SPEC-PF-22):** a área Atividade do contrato tem comentários com menção (@pessoa ou @grupo) e o histórico automático. A menção avisa no sistema; nada sai por e-mail ou mensagem.
+- **Contrato 360, Cliente 360 e painéis (SPEC-PF-23):** o contrato abre numa página única com a árvore cliente → contratos → filhos, as seções do processo e os dados principais ao lado. Os painéis abrem com indicadores e gráficos; Produção abre na visão com gráficos e Estoque abre em Disponibilidade.
+- **Configurações:** além de editar, a tela cria parâmetros, listas e etapas.
+- **Lançamento do Omie sem vínculo:** três caminhos (corrigir no Omie, vincular aqui com sugestões explicadas, ou marcar fora de contrato), nunca por aproximação.

@@ -5,26 +5,26 @@
     "adapta": "0.7.0",
     "adaptaCliente": "0.7.0"
   },
-  "generatedAt": "2026-12-01T17:14:34.000Z",
+  "generatedAt": "2026-12-01T18:42:04.000Z",
   "files": [
     {
       "path": "04_fase-atual/fase.md",
-      "sha256": "5e01a381fd7dee94f58c2ef94224974f6a76a9a8541afb82ed8df6632112ddf6",
+      "sha256": "efb507d17801f0fa7da0c3ae69b7a8c67991df4bed0050aea26a5c4de843a120",
       "classification": "fase-atual"
     },
     {
       "path": "04_fase-atual/specs/00-INDICE.md",
-      "sha256": "911cdf663fe67bd7eb016d30bc9d752a4d945b3f140b80c859b70624b9ee6000",
+      "sha256": "64ef8a0464be2a30c78dee7f574d1e7506f2a81b5339a6bbfe2211b9ff617668",
       "classification": "spec-fase-atual"
     },
     {
       "path": "04_fase-atual/specs/spec-pf-01-configuracoes-e-parametros.md",
-      "sha256": "b25120612ce9d5a03b5a804786b38c477217595bbb1337d2e1f8ba0344f5fd42",
+      "sha256": "0d0bee8326950863280ccfad440667fd83f736aea37e97eb4a311ea7dccbef57",
       "classification": "spec-fase-atual"
     },
     {
       "path": "04_fase-atual/specs/spec-pf-02-usuarios-grupos-e-permissoes.md",
-      "sha256": "2443ca5abe20b36e8fea7bd94ab9c6ec3663085ccea0fb339e023f764d8e53b1",
+      "sha256": "038a79fa21bf50966920fb1cdf2bc25b2e543c216ae1a2d7033ea28ae0181723",
       "classification": "spec-fase-atual"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "04_fase-atual/specs/spec-pf-06-fluxo-de-etapas-e-aprovacao.md",
-      "sha256": "f760005ce277a82d475b81776411009812d4e7167c4aca44a655750ddbfe12be",
+      "sha256": "833fc9d796c0b80959c2f6385e31f77e31ba91819fb67ac04387df97b81c6a3b",
       "classification": "spec-fase-atual"
     },
     {
@@ -54,17 +54,17 @@
     },
     {
       "path": "04_fase-atual/specs/spec-pf-08-producao-e-rom.md",
-      "sha256": "5b1740589889eb17482767d64637f4b692444140fe270b45234387e473dd2001",
+      "sha256": "1862901786c6dda35ff568e4c3e14fb08e8610488ebe0750dfe16d5ec74b6892",
       "classification": "spec-fase-atual"
     },
     {
       "path": "04_fase-atual/specs/spec-pf-09-estoque-reservas-e-disponibilidade.md",
-      "sha256": "0e7f898ca7ee9357ead7e6efa1bb74bfc029802ad8bb1f7a302229532f98f28b",
+      "sha256": "195924ecd6374432870bd9b42282d3c4b33f5a2bd3ae9fad05e3e2fec781d5e1",
       "classification": "spec-fase-atual"
     },
     {
       "path": "04_fase-atual/specs/spec-pf-10-necessidade-de-producao.md",
-      "sha256": "3a1ab89ebad9743bc57f35452edcc74cfc8cd3a9b5fe1f6b9ce1fe27de0cc8a7",
+      "sha256": "682749a1f9678d74f3a622086e34bd0257c6d35e6f19e54d2624d814fa8594c8",
       "classification": "spec-fase-atual"
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "path": "04_fase-atual/specs/spec-pf-14-faturamento-omie-por-projeto.md",
-      "sha256": "f7a7188fab355b209948b5d36d1510781d0e91b7a225910819bc8ab149b4da3b",
+      "sha256": "ede3e6e08768903f30d8334ebd3a5d39a2f5940991803c41b4a298a79b80c1dc",
       "classification": "spec-fase-atual"
     },
     {
@@ -99,12 +99,12 @@
     },
     {
       "path": "04_fase-atual/specs/spec-pf-17-fontes-cargas-e-saude.md",
-      "sha256": "c76a4df948b7e7cdbd63ea4ccfcd082d654e8600df3b11808bf9d906932ab7d2",
+      "sha256": "2b822df6ecee4462ec16f9c9f232990f9fdc337238ac7c625d50c84d1e2973a9",
       "classification": "spec-fase-atual"
     },
     {
       "path": "04_fase-atual/specs/spec-pf-18-visao-geral-indicadores-e-exportacao.md",
-      "sha256": "b3c17f3a9b8ea581ad62b6173dd5b190260fa8b837bc0dc512a5beebc8149fb1",
+      "sha256": "c2f8a2d1f358f0799a7cb39509b761827b21cbb7fa2f9083698dcd86755ed51a",
       "classification": "spec-fase-atual"
     },
     {
@@ -115,6 +115,21 @@
     {
       "path": "04_fase-atual/specs/spec-pf-20-validacao-e-aceite-final.md",
       "sha256": "020c7f112e27bb0877a69536e4df24a204aa13b3a0135ce93ec65af93bc80fbb",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-21-fluxo-de-trabalho-responsaveis-e-checklists.md",
+      "sha256": "f361be13efc2084dfa552019add499a7a9d96dac22b88e7287a8405d387beed1",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-22-comentarios-e-mencoes.md",
+      "sha256": "df02163a4af5f2db58c748d7f2c01e5162f00c84218d1f54281c9b8e2dce1661",
+      "classification": "spec-fase-atual"
+    },
+    {
+      "path": "04_fase-atual/specs/spec-pf-23-contrato-360-cliente-360-e-paineis.md",
+      "sha256": "c1def6cae9e2286aa5b5ba85ac58d75242dc5a4d973c6597e32cf7588569b306",
       "classification": "spec-fase-atual"
     }
   ],

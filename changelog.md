@@ -32,3 +32,7 @@
 - SISAP sai deste pacote; produção entra à mão ou pela planilha de produção genérica.
 - Lançamento do Omie sem vínculo resolvido por três caminhos (corrigir no Omie, vincular aqui com sugestões explicadas, fora de contrato).
 - Escopo §16.5 com o complemento.
+
+## 2026-12-01 (noite) — Meu dia
+
+- Emenda na PF-23: página "Meu dia" com todos os afazeres da pessoa (menções, checklists, aprovações e exceções do setor, navios e tarefas pessoais), CA-PF-23-10 e PF-T23.7. Total: 133 tasks.

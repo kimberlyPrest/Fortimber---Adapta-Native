@@ -113,4 +113,12 @@ Prova por cenário demonstrado; registro de testes automatizados não exigido (d
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 01/12/2026 | Decisão da consultora em 01/12/2026 (noite) | PF-T23.7 (nova) | Página "Meu dia" com todos os afazeres da pessoa |
+
+**Emenda de 01/12/2026 (noite):** nova página **Meu dia**, logo abaixo do Painel no menu, para todos os grupos. Lista, numa página só, todos os afazeres da pessoa logada, agrupados em Atrasados, Hoje e Próximos dias: menções a ela (SPEC-PF-22), checklists em que ela é a responsável (SPEC-PF-21), aprovações e exceções do setor dela (SPEC-PF-16), navios perto do deadline para Logística e Direção (sem repetir o que já aparece como exceção) e tarefas pessoais que ela mesma anota ("Anotar uma tarefa para hoje"). Cada linha tem o tipo, o contrato, a ação que leva à tela certa e a marca "feito". Marcar como feito em "Meu dia" não resolve a exceção (isso continua em "Tratar"). Ao lado: progresso do dia (feitos/total) e contagem por tipo. A tarefa pessoal só é vista pela própria pessoa. No topo das páginas, a busca e o sino ficam lado a lado.
+
+**CA-PF-23-10:** "Meu dia" mostra, para a pessoa logada, exatamente os itens das quatro origens acima mais as tarefas pessoais dela, sem duplicar o mesmo fato; marcar como feito não muda o estado da exceção.
+
+| ID | Task | Dono | SPEC | Checklist/aceite | Recorte da prova | Status |
+|---|---|---|---|---|---|---|
+| PF-T23.7 | Construir a página "Meu dia" com os afazeres da pessoa, tarefas pessoais, progresso e contagem por tipo | Fábio Pimentel (Champion) | SPEC-PF-23 | Quatro origens + tarefas pessoais.<br>Sem duplicidade.<br>"Feito" não resolve exceção. | CA-PF-23-10 | A fazer |
